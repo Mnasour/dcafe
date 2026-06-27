@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مقهى ديسكفري — الشريك الأدبي</title>
+  <meta name="description" content="مقهى ديسكفري — فضاء ثقافي يجمع القهوة والأدب في الجبيل الصناعية" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- شريط تقدم التمرير -->
+<div id="sp" aria-hidden="true"></div>
+
+<!-- ═══════ NAVIGATION ═══════ -->
+<header id="nav">
+
+  <!-- checkbox مخفي يتحكم في فتح/إغلاق القائمة — يجب أن يكون sibling مباشر لـ mob-nav -->
+  <input type="checkbox" id="navToggle" class="nav-toggle-input" />
+
+  <div class="nav-inner container">
+
+    <a href="#home" class="nav-logo">
+      <img src="img/logo.png" alt="ديسكفري" />
+    </a>
+
+    <nav class="nav-links" aria-label="القائمة الرئيسية">
+      <a href="#literary"    class="nl">الشريك الأدبي</a>
+      <a href="#events"      class="nl">الفعاليات</a>
+      <a href="#impact"      class="nl">الأثر</a>
+      <a href="#initiatives" class="nl">المبادرات</a>
+      <a href="#partners"    class="nl">الشراكات</a>
+    </nav>
+
+    <label class="hbg" for="navToggle" aria-label="تبديل القائمة">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+  </div>
+
+  <!-- قائمة الموبايل -->
+  <nav class="mob-nav" id="mobNav" aria-label="القائمة المحمولة">
+    <label for="navToggle" class="mob-nav-close" aria-label="إغلاق القائمة">
+      <span></span>
+      <span></span>
+    </label>
+    <a href="#literary"    onclick="document.getElementById('navToggle').checked=false;document.body.style.overflow=''">الشريك الأدبي</a>
+    <a href="#events"      onclick="document.getElementById('navToggle').checked=false;document.body.style.overflow=''">الفعاليات</a>
+    <a href="#impact"      onclick="document.getElementById('navToggle').checked=false;document.body.style.overflow=''">الأثر</a>
+    <a href="#initiatives" onclick="document.getElementById('navToggle').checked=false;document.body.style.overflow=''">المبادرات</a>
+    <a href="#partners"    onclick="document.getElementById('navToggle').checked=false;document.body.style.overflow=''">الشراكات</a>
+  </nav>
+</header>
+
+<!-- ═══════ HERO ═══════ -->
+<section class="hero" id="home">
+  <video class="hero-video" autoplay muted loop playsinline preload="auto" fetchpriority="high">
+    <source src="img/hero.mp4" type="video/mp4" />
+  </video>
+  <div class="hero-overlay" aria-hidden="true"></div>
+  <div class="hero-content">
+    <h1 class="hero-title">
+      <span class="ht-inline">فــضاء ثـقافي <span class="ht-accent">يُـلهم</span></span>
+    </h1>
+    <p class="hero-about-text">
+     مقهى ديسكفري مساحة ثقافية تسعى الى تعزيز الوعي الثقافي، وتقديم تجارب تثري الفكر وتحتفي بالإبداع والفنون.
+      منذ عام 2023 نعمل على المساهمة في إثراء المشهد الثقافي، وجعل الثقافة أكثر قربًا من المجتمع من خلال
+      مبادرات وفعاليات متنوعة تترك أثرًا مستدامًا.
+    </p>
+    <a href="#inspiration" class="btn-hero btn-glass">اكـــتشف أكـــثر</a>
+  </div>
+  <a href="#inspiration" class="scroll-hint-arrow" aria-label="انزل للأسفل">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="6 9 12 15 18 9"></polyline>
+    </svg>
+  </a>
+</section>
+
+<!-- ═══════ INSPIRATION (Leadership Quote) ═══════ -->
+<section class="inspiration" id="inspiration">
+  <div class="container">
+    <div class="inspiration-inner">
+
+      <!-- جانب الصورة -->
+      <div class="insp-image reveal-fade" style="--d: .05s">
+        <div class="insp-img-wrapper">
+          <img src="img/mbs-new.jpg"
+               alt="الأمير محمد بن سلمان"
+               class="insp-img" />
+        </div>
+      </div>
+
+      <!-- جانب الاقتباس -->
+      <div class="insp-quote reveal-up" style="--d: .15s">
+        <div class="insp-quote-body">
+          <blockquote class="insp-text">
+            الثقافة لها أهمية محورية في التنمية الاجتماعية والاقتصادية، وفي تحسين جودة الحياة، ودورها في
+             حفظ الهوية والتاريخ، وفي التعبير عن التنوع الحضاري الغني الذي تحظى به المملكة
+          </blockquote>
+          <div class="insp-author-block">
+            <p class="insp-author-name"> محمد بن سلمان بن عبدالعزيز آل سعود</p>
+            <p class="insp-author-title">ولي العهد رئيس مجلس الوزراء</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ LITERARY PARTNER ═══════ -->
+<section class="literary section" id="literary">
+  <div class="container">
+    <div class="lit-grid">
+
+      <div class="lit-visual reveal-up">
+        <div class="lit-badge-wrap">
+          <img src="img/literary-badge.png"
+               alt="شعار الشريك الأدبي"
+               class="lit-badge-img" />
+        </div>
+      </div>
+
+      <div class="lit-text reveal-up" style="--d: .1s">
+        <h2 class="section-title"> عـن مـبادرة الـشريك الأدبي</h2>
+        <p class="body-text">
+          لأن الثقافة أسلوب حياة، تسعى مبادرة الشريك الأدبي من هيئة الأدب والنشر والترجمة إلى بناء شراكات أدبية فاعلة تعزّز حضور الأدب في المجتمع، من خلال فعاليات ثقافية متنوعة تُقام في الأماكن التي يرتادها الجمهور بمختلف اهتماماته، لتجعل التجربة الثقافية أكثر قرباً وتفاعلاً مع القطاع الأدبي في المملكة، مما يسهم في رفع الوعي الثقافي العام، ودعم الإبداع المحلي، في بيئات مبتكرة تحتفي بالكلمة وتحتضن الحوار.
+
+
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ EVENTS ═══════ -->
+<section class="events section" id="events">
+  <div class="container">
+
+    <div class="section-head reveal-up" style="text-align: center">
+      <span class="section-label">الأرشيف الثقافي</span>
+      <h2 class="section-title">مـشاركاتنا الـسنوية</h2>
+      <p class="section-sub" style="margin-inline: auto">الفعاليات في إطار مبادرة الشريك الأدبي</p>
+    </div>
+
+    <div class="year-tabs reveal-up" style="--d: .1s; margin-inline: auto" role="tablist">
+      <button class="ytab on" role="tab" aria-selected="true"  onclick="showYear('2024', this)">٢٠٢٤</button>
+      <button class="ytab"    role="tab" aria-selected="false" onclick="showYear('2025', this)">٢٠٢٥</button>
+      <button class="ytab"    role="tab" aria-selected="false" onclick="showYear('2026', this)">٢٠٢٦</button>
+      <button class="ytab"    role="tab" aria-selected="false" onclick="showYear('2027', this)">٢٠٢٧</button>
+    </div>
+
+    <div id="yearPanels"></div>
+
+  </div>
+</section>
+
+<!-- ═══════ IMPACT ═══════ -->
+<section class="impact section" id="impact">
+  <div class="container">
+
+    <div class="section-head reveal-up" style="text-align: center">
+      <span class="section-label">الأثر والتأثير</span>
+      <h2 class="section-title">أثــرنا في الــمجتمع</h2>
+      <p class="section-sub" style="margin-inline: auto">نصنع أثراً يبقى</p>
+    </div>
+
+    <div class="impact-grid">
+
+      <div class="icard reveal-up" style="--d: .05s">
+        <div class="icard-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+          </svg>
+        </div>
+        <h3>تقريب الأدب</h3>
+        <p>نُقرّب الأدب من الناس بجعل المقهى منصةً ثقافية في متناول الجميع.</p>
+      </div>
+
+      <div class="icard reveal-up" style="--d: .1s">
+        <div class="icard-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+          </svg>
+        </div>
+        <h3>بناء المجتمع</h3>
+        <p>نبني مجتمعاً ثقافياً نابضاً يجمع المثقفين والمبدعين حول طاولة واحدة.</p>
+      </div>
+
+      <div class="icard reveal-up" style="--d: .15s">
+        <div class="icard-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+          </svg>
+        </div>
+        <h3>رفع الوعي الثقافي</h3>
+        <p>نُسهم في رفع الوعي الثقافي بأساليب مبتكرة تجمع الأدب والفنون.</p>
+      </div>
+
+      <div class="icard reveal-up" style="--d: .2s">
+        <div class="icard-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/>
+          </svg>
+        </div>
+        <h3>شراكات استراتيجية</h3>
+        <p>نُعزز شراكات مع الجهات الثقافية لنكون حلقة وصل في منظومة الثقافة السعودية.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ INITIATIVES ═══════ -->
+<section class="initiatives section" id="initiatives">
+  <div class="container">
+
+    <div class="section-head reveal-up" style="text-align: center">
+      <span class="section-label">مبادراتنا</span>
+      <h2 class="section-title">مـبادراتنا الـثقافية</h2>
+      <p class="section-sub" style="margin-inline: auto">مبادرات أطلقها مقهى ديسكفري لإثراء المشهد الثقافي</p>
+    </div>
+
+    <div class="init-grid">
+
+      <div class="init-card reveal-up" style="--d: .05s">
+        <div class="init-img-wrap">
+          <img src="img/init-waves.png" alt="مبادرة بين الأمواج والمصانع" class="init-img" />
+        </div>
+        <div class="init-body">
+          <span class="init-cat">مبادرة ثقافية</span>
+          <h3 class="init-title">بين الأمواج والمصانع</h3>
+          <p class="init-desc">مبادرة ثقافية في الجبيل تهدف إلى إبراز معالم وهوية المدينة كمدينة تجمع البحر والصناعة.</p>
+        </div>
+      </div>
+
+      <div class="init-card reveal-up" style="--d: .1s">
+        <div class="init-img-wrap">
+          <img src="img/init-story.png" alt="مبادرة قصتي من الجبيل" class="init-img" />
+        </div>
+        <div class="init-body">
+          <span class="init-cat">مبادرة أدبية</span>
+          <h3 class="init-title">قصتي من الجبيل</h3>
+          <p class="init-desc">مبادرة تهدف إلى إشراك الأطفال في كتابة قصص قصيرة عن مدينتهم بأسلوب إبداعي.</p>
+        </div>
+      </div>
+
+      <div class="init-card reveal-up" style="--d: .15s">
+        <div class="init-img-wrap">
+          <img src="img/White Black Brown Simple Minimalist We Are Hiring Invitation.png" alt="مبادرة بَين" class="init-img init-img--cover" />
+        </div>
+        <div class="init-body">
+          <span class="init-cat">مبادرة حوارية</span>
+          <h3 class="init-title">مبادرة بَين</h3>
+          <p class="init-desc">مبادرة ثقافية أدبية تجمع الأدب والثقافة والتراث في مساحة حوارية تثري المشهد الثقافي.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ PARTNERS ═══════ -->
+<section class="partners section" id="partners">
+  <div class="container">
+    <div class="section-head reveal-up" style="text-align: center">
+      <span class="section-label">شركاؤنا</span>
+      <h2 class="section-title">الـجهات الـمشاركة</h2>
+      <p class="section-sub" style="margin-inline: auto">الجهات والمؤسسات التي شاركتنا مسيرتنا الثقافية</p>
+    </div>
+  </div>
+  <div class="marquee-wrap" id="marqueeWrap">
+    <div class="marquee-inner" id="marqueeInner"></div>
+  </div>
+</section>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer class="footer">
+  <div class="footer-main">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- عمود العلامة التجارية -->
+        <div class="footer-brand">
+          <img src="img/logo.png" alt="ديسكفري" class="footer-logo" />
+          <p class="footer-tagline">فضاء ثقافي يجمع القهوة والكتاب والأدب في الجبيل الصناعية.</p>
+          <div class="footer-social">
+            <a href="https://x.com/discoveryjubail"
+               target="_blank" rel="noopener"
+               aria-label="إكس" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.259 5.631 5.905-5.631zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/discoveryjubail"
+               target="_blank" rel="noopener"
+               aria-label="إنستغرام" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/company/discoveryjubail"
+               target="_blank" rel="noopener"
+               aria-label="لينكدإن" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/966534820200"
+               target="_blank" rel="noopener"
+               aria-label="واتساب" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- عمود الروابط السريعة -->
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <div class="footer-links">
+            <a href="#literary">الشريك الأدبي</a>
+            <a href="#events">الفعاليات</a>
+            <a href="#impact">الأثر</a>
+            <a href="#initiatives">المبادرات</a>
+            <a href="#partners">الشراكات</a>
+          </div>
+        </div>
+
+        <!-- عمود التواصل -->
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <div class="footer-contact">
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                   width="16" height="16" aria-hidden="true">
+                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+              <a href="mailto:Discoveryjubail@gmail.com">Discoveryjubail@gmail.com</a>
+            </div>
+            <div class="footer-contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                   width="16" height="16" aria-hidden="true">
+                <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+              <span>الجبيل الصناعية، المملكة العربية السعودية</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- شريط الحقوق -->
+      <div class="footer-bottom">
+        <p class="footer-copy">© <span id="yr"></span> مقهى ديسكفري. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════ EVENT MODAL ═══════ -->
+<div class="ev-modal" id="evModal"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="modalTitle">
+  <div class="ev-modal-box">
+    <button class="ev-modal-close"
+            onclick="closeModal(event)"
+            aria-label="إغلاق">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M18 6L6 18M6 6l12 12"/>
+      </svg>
+    </button>
+    <div class="ev-modal-img-wrap">
+      <img id="modalImg" src="" alt="" />
+    </div>
+    <div class="ev-modal-body">
+      <h3 class="ev-modal-title" id="modalTitle"></h3>
+      <p class="ev-modal-desc"  id="modalDesc"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
